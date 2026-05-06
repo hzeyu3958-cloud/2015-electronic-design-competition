@@ -1,0 +1,22 @@
+# Build files
+moni_1/MDK-ARM/moni_1/*.o
+moni_1/MDK-ARM/moni_1/*.d
+moni_1/MDK-ARM/moni_1/*.crf
+moni_1/MDK-ARM/moni_1/*.axf
+moni_1/MDK-ARM/moni_1/*.map
+moni_1/MDK-ARM/moni_1/*.lnp
+moni_1/MDK-ARM/moni_1/*.dep
+moni_1/MDK-ARM/moni_1/*.htm
+moni_1/MDK-ARM/*.log
+moni_1/MDK-ARM/*.lst
+
+# Keil project user files
+*.uvguix.*
+*.uvoptx
+
+# Temporary files
+_tmp_*
+*.zip
+
+# Snapshots
+.snapshots/
